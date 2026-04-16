@@ -1,0 +1,41 @@
+# Flutter
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub/
+build/
+flutter_*.png
+lib/generated_plugin_registrant.dart
+
+# Android
+android/.gradle/
+android/app/build/
+android/build/
+android/local.properties
+android/**/local.properties
+android/**/gradle-wrapper.jar
+android/**/gradle-wrapper.properties
+android/**/generated
+
+# iOS
+ios/.symlinks/
+ios/Pods/
+ios/Runner.xcworkspace/
+ios/Runner.xcodeproj/project.xcworkspace/
+ios/Runner.xcodeproj/xcuserdata/
+ios/Runner.xcworkspace/xcuserdata/
+
+# VS Code
+.vscode/
+
+# IntelliJ
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db

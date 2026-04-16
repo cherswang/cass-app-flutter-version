@@ -1,0 +1,10 @@
+[
+  {
+    "context": [
+      "/app/**"
+    ],
+    "target": "http://192.168.41.102:82",
+    "changeOrigin": true,
+    "secure": false
+  }
+]
